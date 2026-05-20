@@ -1,0 +1,121 @@
+
+    /* ----- Reset y base ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* ----- Contenedor principal de la calculadora ----- */
+    .calculadora {
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+      width: 300px;
+      overflow: hidden;
+    }
+
+    /* ----- Pantalla / Display ----- */
+    .display {
+      background-color: #1e2a3a;
+      padding: 20px 20px 14px;
+      text-align: right;
+    }
+
+    .display__expresion {
+      font-size: 13px;
+      color: #7a9abf;
+      min-height: 18px;
+      margin-bottom: 6px;
+      font-family: 'Courier New', monospace;
+      letter-spacing: 0.5px;
+    }
+
+    .display__resultado {
+      font-size: 36px;
+      font-weight: 600;
+      color: #ffffff;
+      font-family: 'Courier New', monospace;
+      letter-spacing: -1px;
+    }
+
+    /* ----- Grilla de botones ----- */
+    .botones {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background-color: #dde1e7;
+    }
+
+    /* ----- Botón base ----- */
+    .btn {
+      padding: 18px 10px;
+      font-size: 16px;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.1s ease, transform 0.08s ease;
+      background-color: #ffffff;
+      color: #1e2a3a;
+    }
+
+    .btn:hover {
+      background-color: #f0f2f5;
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+      background-color: #e2e6ea;
+    }
+
+    /* ----- Botones de función (AC, %) ----- */
+    .btn--funcion {
+      background-color: #f0f2f5;
+      color: #4a6080;
+    }
+
+    .btn--funcion:hover {
+      background-color: #e2e6ea;
+    }
+
+    /* ----- Botones de operador (+, -, ×, ÷) ----- */
+    .btn--operador {
+      background-color: #f0f2f5;
+      color: #1a5fb4;
+      font-size: 18px;
+    }
+
+    .btn--operador:hover {
+      background-color: #ddeaff;
+    }
+
+    /* ----- Botón igual (=) ----- */
+    .btn--igual {
+      background-color: #1a5fb4;
+      color: #ffffff;
+      font-size: 18px;
+    }
+
+    .btn--igual:hover {
+      background-color: #1450a0;
+    }
+
+    .btn--igual:active {
+      background-color: #0f3d80;
+    }
+
+    /* ----- Botón doble ancho (0) ----- */
+    .btn--doble {
+      grid-column: span 2;
+      text-align: left;
+      padding-left: 24px;
+    }

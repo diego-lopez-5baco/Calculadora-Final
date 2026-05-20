@@ -1,0 +1,61 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+
+<!-- ============================================================
+     BODY — Estructura HTML
+     ============================================================ -->
+<body>
+
+  <div class="calculadora">
+
+    <!-- Pantalla -->
+    <div class="display">
+      <div class="display__expresion" id="expresion"></div>
+      <div class="display__resultado" id="resultado">0</div>
+    </div>
+
+    <!-- Botones -->
+    <div class="botones">
+
+      <!-- Fila 1: AC, +/-, %, ÷ -->
+      <button class="btn btn--funcion" data-valor="clear">AC</button>
+      <button class="btn btn--funcion" data-valor="signo">+/−</button>
+      <button class="btn btn--funcion" data-valor="%">%</button>
+      <button class="btn btn--operador" data-valor="/">÷</button>
+
+      <!-- Fila 2: 7, 8, 9, × -->
+      <button class="btn" data-valor="7">7</button>
+      <button class="btn" data-valor="8">8</button>
+      <button class="btn" data-valor="9">9</button>
+      <button class="btn btn--operador" data-valor="*">×</button>
+
+      <!-- Fila 3: 4, 5, 6, − -->
+      <button class="btn" data-valor="4">4</button>
+      <button class="btn" data-valor="5">5</button>
+      <button class="btn" data-valor="6">6</button>
+      <button class="btn btn--operador" data-valor="-">−</button>
+
+      <!-- Fila 4: 1, 2, 3, + -->
+      <button class="btn" data-valor="1">1</button>
+      <button class="btn" data-valor="2">2</button>
+      <button class="btn" data-valor="3">3</button>
+      <button class="btn btn--operador" data-valor="+">+</button>
+
+      <!-- Fila 5: 0, ., = -->
+      <button class="btn btn--doble" data-valor="0">0</button>
+      <button class="btn" data-valor=".">.</button>
+      <button class="btn btn--igual" data-valor="=">=</button>
+
+    </div>
+  </div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
